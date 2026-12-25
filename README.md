@@ -5,6 +5,10 @@ A terminal-based implementation of the turn-based labyrinth game developed for t
 **Portfolio maintainer:** Pedro Fuertes Chacón  
 **Original development:** 2024
 
+## Related implementation
+
+[Irrgarten — Java](https://github.com/pedro-fuertes/irrgarten-java) implements the same academic project in Java.
+
 ## Features
 
 - Turn-based multiplayer gameplay on a randomly populated 7 × 7 grid.
