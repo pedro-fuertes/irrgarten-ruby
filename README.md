@@ -15,7 +15,7 @@ A terminal-based implementation of the turn-based labyrinth game developed for t
 
 ## Run locally
 
-Requires Ruby (a modern Ruby 3.x installation is recommended; the exact original version is unknown). No external gems are required. The console uses Ruby's standard `io/console` library.
+Requires Ruby (tested with Ruby 4.0.10 on Linux; the exact original version is unknown). No external gems are required. The console uses Ruby's standard `io/console` library.
 
 From the repository root, in an interactive terminal:
 
@@ -51,7 +51,14 @@ An additional regression check created during portfolio preparation is available
 ruby checks/smoke.rb
 ```
 
-It checks empty movement lists, equipment usage and display, and runs 100 bounded random-movement simulations. These Ruby commands were not executed during portfolio preparation because a Ruby interpreter was unavailable in the review environment.
+It checks empty movement lists, equipment usage and display, the consecutive-hit limit and reset behavior, and monster placement. It also runs 100 seeded random-movement simulations with a limit of 1,000 turns each.
+
+Validation on Ruby 4.0.10 (Linux, x86-64) on December 26, 2026:
+
+- All 22 Ruby files passed syntax checks.
+- Both non-interactive practice demonstrations ran successfully.
+- All regression assertions passed; 100 of 100 simulated games reached the exit within the turn limit.
+- Both interactive entry points (`main.rb` and `lib/test_p3.rb`) were checked in a pseudo-terminal, including all four arrow keys, turn updates and Ctrl+C exit.
 
 ## Project history
 

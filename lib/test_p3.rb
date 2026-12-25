@@ -12,8 +12,8 @@ module Irrgarten
 
       controller=Control::Controller.new(juego,vista)
       controller.play
-      end
     end
+  end
 end
 
 Irrgarten::TestP3.main

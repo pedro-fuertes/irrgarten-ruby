@@ -46,11 +46,16 @@ module Irrgarten
 
       puts "\nPruebas de la clase Game:"
       game = Game.new(3)
-      puts "Estado del juego después de configurar el laberinto:\n#{game.game_state}"
+      state = game.game_state
+      puts "Estado del juego después de configurar el laberinto:"
+      puts state.labyrinth
+      puts state.players
+      puts state.monsters
+      puts state.log
+      puts "Jugador actual: #{state.current_player}"
+      puts "¿Hay un ganador? #{state.winner}"
 
-      puts "Estado actual del juego:\n#{game.game_state}"
-
-      puts "¡El juego ha terminado!"
+      puts "¡La demostración ha terminado!"
     end
   end
 end

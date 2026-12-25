@@ -20,7 +20,7 @@ module Irrgarten
       puts  ""
       puts "Probando clase Shield"
       shield = Shield.new(2.0,2)
-      puts "poder del arma: #{shield.protect}"
+      puts "poder del escudo: #{shield.protect}"
       puts shield.to_s
       puts "Ha sido descartada el arma? #{shield.discard}"
 

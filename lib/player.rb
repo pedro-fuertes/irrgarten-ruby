@@ -82,7 +82,7 @@ module Irrgarten
     end
 
     def to_s
-      return super + " Consecutive hits = #{@consecutive_hits}, Weapons= #{@weapons.size()}, Shields = #{@shields.size()}"
+      return super + " Consecutive hits = #{@consecutive_hits}, Weapons = #{@weapons.size()}, Shields = #{@shields.size()}}"
     end
 
     private
@@ -147,7 +147,7 @@ module Irrgarten
       	reset_hits
       end
 
-      @consecutive_hits == HITS2LOSE || dead?
+      @consecutive_hits >= HITS2LOSE || dead?
     end
 
     def reset_hits

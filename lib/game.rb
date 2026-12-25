@@ -97,8 +97,9 @@ module Irrgarten
 
       MAX_MONSTERS.times do |i|
         monster = Monster.new("Monster #{i}", Dice.random_intelligence, Dice.random_strength)
-        @monsters << monster
-        @labyrinth.add_monster(Dice.random_pos(ROWS), Dice.random_pos(COLS), monster)
+        if @labyrinth.add_monster(Dice.random_pos(ROWS), Dice.random_pos(COLS), monster)
+          @monsters << monster
+        end
       end
 
       NUM_BLOCKS.times do
